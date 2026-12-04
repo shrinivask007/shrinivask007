@@ -2,11 +2,11 @@
 
 # 👋 Hi, I'm Shrinivas Kathare
 
-### 🚀 Passionate Web Developer
+### 🚀 Passionate Web Developer & AI Enthusiast
 
-[![Portfolio](https://img.shields.io/badge/My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shrinivask007.github.io/Portfolio/)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shrinivassk18@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=shrinivask007&label=Profile%20Views&color=0e75b6&style=flat-square)](https://github.com/shrinivask007)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shrinivask007.github.io/Portfolio/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shrinivassk18@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=shrinivask007&label=Views&color=0e75b6&style=flat-square)](https://github.com/shrinivask007)
 
 </div>
 
@@ -25,11 +25,11 @@
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Connect with Me</h3>
-      <p>
+      <p style="line-height: 2.2;">
         <a href="https://twitter.com/iamshree_007"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" alt="Twitter"/></a>
         <a href="https://linkedin.com/in/shrinivas-kathare"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
         <a href="https://instagram.com/iamshree_007"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
-        <a href="https://fb.com/hriniva.kathare.5"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a><br>
+        <a href="https://fb.com/hriniva.kathare.5"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a>
         <a href="https://www.hackerrank.com/shrinivas007"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
         <a href="https://www.leetcode.com/shrinivassk18"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
         <a href="https://auth.geeksforgeeks.org/user/shrinivaskathare"><img src="https://img.shields.io/badge/GeeksforGeeks-00CC00?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
