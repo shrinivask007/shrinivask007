@@ -8,34 +8,41 @@
 [![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shrinivassk18@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=shrinivask007&label=Profile%20Views&color=0e75b6&style=flat-square)](https://github.com/shrinivask007)
 
----
-
-### 🧑‍💻 About Me
-
-- 🔭 Currently working on **AI-ML**
-- 🌱 Currently learning **DevOps**
-- 💬 Ask me about **Coding**
-- 📫 Reach me at **shrinivassk18@gmail.com**
+</div>
 
 ---
 
-## 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://twitter.com/iamshree_007"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-  <a href="https://linkedin.com/in/shrinivas-kathare"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/iamshree_007"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://fb.com/hriniva.kathare.5"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-  <a href="https://www.hackerrank.com/shrinivas007"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
-  <a href="https://www.leetcode.com/shrinivassk18"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-  <a href="https://auth.geeksforgeeks.org/user/shrinivaskathare"><img src="https://img.shields.io/badge/GeeksforGeeks-00CC00?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
-</p>
+<table width="100%" border="0">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧑‍💻 About Me</h3>
+      <p>
+        🔭 Currently working on <b>AI-ML</b><br>
+        🌱 Currently learning <b>DevOps</b><br>
+        💬 Ask me about <b>Coding</b><br>
+        📫 Reach me at <b>shrinivassk18@gmail.com</b>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Connect with Me</h3>
+      <p>
+        <a href="https://twitter.com/iamshree_007"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" alt="Twitter"/></a>
+        <a href="https://linkedin.com/in/shrinivas-kathare"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+        <a href="https://instagram.com/iamshree_007"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+        <a href="https://fb.com/hriniva.kathare.5"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a><br>
+        <a href="https://www.hackerrank.com/shrinivas007"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
+        <a href="https://www.leetcode.com/shrinivassk18"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+        <a href="https://auth.geeksforgeeks.org/user/shrinivaskathare"><img src="https://img.shields.io/badge/GeeksforGeeks-00CC00?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🛠️ Tech Stack
 
-<table width="100%">
+<table width="100%" border="0">
   <tr>
     <td width="50%" valign="top">
       <h4>💻 Languages</h4>
@@ -125,7 +132,6 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shrinivask007&theme=react" alt="repos per language" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=shrinivask007&theme=react&border_radius=10" alt="streak stats" />
-
+<img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shrinivask007&theme=react" alt="repos per language" />
+<img height="195" src="https://github-readme-streak-stats.herokuapp.com/?user=shrinivask007&theme=react&border_radius=10" alt="streak stats" />
 </div>
