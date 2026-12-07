@@ -132,6 +132,6 @@
 
 <div align="center">
 
-<img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shrinivask007&theme=react" alt="repos per language" />
-<img height="195" src="https://github-readme-streak-stats.herokuapp.com/?user=shrinivask007&theme=react&border_radius=10" alt="streak stats" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shrinivask007&theme=react" alt="repos per language" />
+<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=shrinivask007&theme=react&border_radius=10" alt="streak stats" />
 </div>
