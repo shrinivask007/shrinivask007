@@ -99,7 +99,3 @@
   <img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shrinivask007&theme=react" alt="repos per language" />
   <img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=shrinivask007&theme=react&border_radius=10" alt="streak stats" />
 </div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/shrinivask007/shrinivask007/output/snake.svg" alt="Snake animation" />
-</div>
